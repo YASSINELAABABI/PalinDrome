@@ -12,10 +12,10 @@ function check(){
     const reversed = reversedWord(word)
 
     if(reversed === word){
-        alert(`${word} is a Palindrome word`)
+        alert(`${word} is a Palindrome word ✔`)
     }
     else(
-        alert(`${word} is not a Palindrome word`)
+        alert(`${word} is not a Palindrome word ❌`)
     )
     
     
